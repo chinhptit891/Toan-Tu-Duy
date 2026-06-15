@@ -1,0 +1,167 @@
+================================================================================
+GOOGLE PLAY STORE LISTING — TOAN TU DUY
+MVP EDUCATION COMPANY LIMITED | com.edu.tuduynhi
+================================================================================
+
+Ghi chú ASO:
+- Tên app: tối đa 30 ký tự
+- Mô tả ngắn: tối đa 80 ký tự
+- Mô tả đầy đủ: tối đa 4000 ký tự
+- Danh mục gợi ý: Giáo dục (Education)
+- Đối tượng: Trẻ em / Gia đình
+
+================================================================================
+🇻🇳 TIẾNG VIỆT
+================================================================================
+
+--- TÊN ỨNG DỤNG (30 ký tự) ---
+Toan Tu Duy
+
+--- MÔ TẢ NGẮN (80 ký tự) ---
+Học toán tư duy vui cùng Saola! 7 thử thách, 70 câu hỏi, mở khóa danh hiệu.
+
+(Ký tự: 72/80)
+
+--- MÔ TẢ ĐẦY ĐỦ ---
+
+Toan Tu Duy — ứng dụng học toán tư duy dành cho trẻ em, nơi mỗi con số là một cuộc phiêu lưu thú vị!
+
+Cùng Saola Giáo Sư, bé sẽ khám phá thế giới toán học qua bản đồ thử thách đầy màu sắc, 7 mini-game và hệ thống danh hiệu khích lệ học tập mỗi ngày.
+
+🎮 7 THỬ THÁCH TOÁN TƯ DUY
+• Điền số giống nhau — rèn luyện quan sát và suy luận
+• Tìm số liên tiếp — luyện tư duy dãy số
+• Kim tự tháp số — hiểu quy tắc tổng hai ô dưới
+• Trồng cây thông minh — logic hàng và cột
+• Tư duy tổng hợp — giải phương trình logic
+• Ma trận số — điền số theo quy tắc ma trận
+• Mẹo tính nhẩm — bí kíp bình phương số tận cùng 5
+
+🏆 DANH HIỆU & TIẾN ĐỘ
+• 70 câu hỏi (10 câu / mỗi game)
+• Hoàn thành 1 game → mở 1 danh hiệu
+• Theo dõi % hoàn thành trên màn Cúp
+• Khích lệ bé học đều, học vui, có mục tiêu rõ ràng
+
+🦌 SAOLA GIÁO SƯ — NGƯỜI BẠN ĐỒNG HÀNH
+• Linh vật dễ thương, thân thiện với trẻ em
+• Gợi ý từng câu khi bé gặp khó
+• Giao diện vui nhộn, dễ thao tác
+
+✨ DÀNH CHO BÉ & PHỤ HUYNH
+• Không cần đăng ký tài khoản
+• Không quảng cáo
+• Hỗ trợ Tiếng Việt & English
+• Giao diện an toàn, phù hợp trẻ em
+• Tiến độ lưu trên thiết bị — bé có thể học tiếp mọi lúc
+
+🗺️ BẢN ĐỒ PHIÊU LƯU
+Khám phá từ Làng Toán Học đến Thiên Hà Số — mỗi mức là một chủ đề mới, giúp bé hứng thú học toán mà không nhàm chán.
+
+Toan Tu Duy giúp trẻ:
+✓ Phát triển tư duy logic và toán học
+✓ Luyện tập qua trò chơi, không áp lực
+✓ Tự tin giải quyết bài toán từ cơ bản đến nâng cao
+✓ Học có mục tiêu với hệ thống danh hiệu
+
+Tải ngay Toan Tu Duy — học toán vui cùng Saola Giáo Sư!
+
+---
+Phát triển bởi MVP EDUCATION COMPANY LIMITED, Hà Nội, Việt Nam.
+
+--- TỪ KHÓA ASO (tham khảo, gắn tự nhiên trong mô tả) ---
+toán tư duy, học toán, game toán, toán cho trẻ em, tính nhẩm, logic toán,
+kim tự tháp số, ma trận số, giáo dục trẻ em, học toán vui, saola, toán lớp 1
+
+--- GHI CHÚ PHÁT HÀNH LẦN ĐẦU (What's new) ---
+Phiên bản đầu tiên:
+• 7 game toán tư duy với 70 câu hỏi
+• Bản đồ thử thách & hệ thống danh hiệu
+• Saola Giáo Sư hướng dẫn & gợi ý
+• Hỗ trợ Tiếng Việt và English
+
+
+================================================================================
+🇬🇧 ENGLISH
+================================================================================
+
+--- APP NAME (30 characters) ---
+Toan Tu Duy
+
+--- SHORT DESCRIPTION (80 characters) ---
+Fun math thinking with Saola! 7 challenges, 70 questions, unlock achievements.
+
+(Characters: 76/80)
+
+--- FULL DESCRIPTION ---
+
+Toan Tu Duy — a math thinking app for kids where every number is a fun adventure!
+
+Join Professor Saola and explore the world of math through a colorful challenge map, 7 mini-games, and an achievement system that keeps kids motivated every day.
+
+🎮 7 MATH THINKING CHALLENGES
+• Same Number Fill — train observation and reasoning
+• Consecutive Numbers — practice number sequence logic
+• Number Pyramid — learn top cell = sum of two below
+• Smart Tree Planting — row and column logic puzzles
+• Logic Puzzle — solve equation-style brain teasers
+• Number Matrix — fill numbers by matrix rules
+• Mental Math Tricks — master squaring numbers ending in 5
+
+🏆 ACHIEVEMENTS & PROGRESS
+• 70 questions total (10 per game)
+• Complete 1 game → unlock 1 badge
+• Track completion % on the Trophy screen
+• Clear goals that encourage steady learning
+
+🦌 PROFESSOR SAOLA — YOUR LEARNING BUDDY
+• Cute, kid-friendly mascot guide
+• Hints for every question when kids get stuck
+• Colorful, easy-to-use interface
+
+✨ FOR KIDS & PARENTS
+• No account sign-up required
+• No ads
+• Vietnamese & English supported
+• Kid-safe design
+• Progress saved on device — learn anytime
+
+🗺️ ADVENTURE MAP
+Explore from Math Village to Galaxy of Numbers — each level brings a new theme so learning math stays exciting.
+
+Toan Tu Duy helps children:
+✓ Build logic and math thinking skills
+✓ Practice through play, not pressure
+✓ Gain confidence solving problems step by step
+✓ Stay motivated with badges and progress tracking
+
+Download Toan Tu Duy today — learn math the fun way with Professor Saola!
+
+---
+Developed by MVP EDUCATION COMPANY LIMITED, Hanoi, Vietnam.
+
+--- ASO KEYWORDS (reference, weave naturally into description) ---
+math thinking, kids math, math games, brain training, mental math, logic puzzles,
+number pyramid, math for kids, educational games, children learning, saola
+
+--- FIRST RELEASE NOTES (What's new) ---
+Initial release:
+• 7 math thinking games with 70 questions
+• Challenge map & achievement system
+• Professor Saola guides & hints
+• Vietnamese and English support
+
+
+================================================================================
+GOOGLE PLAY CONSOLE — CHECKLIST
+================================================================================
+
+[ ] Tên app: Toan Tu Duy
+[ ] Mô tả ngắn: copy từ section trên (đúng ngôn ngữ)
+[ ] Mô tả đầy đủ: copy từ section trên
+[ ] Feature graphic: assets/images/feature_graphic_1024x500.png
+[ ] Icon: assets/images/app_icon.png
+[ ] Privacy policy URL: (Google Sites link)
+[ ] Danh mục: Education
+[ ] Email liên hệ: nguyentienthanh7435@gmail.com
+[ ] Ảnh chụp màn hình: tối thiểu 2, khuyến nghị 4–8 (phone)

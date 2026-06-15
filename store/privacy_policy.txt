@@ -1,0 +1,141 @@
+CHÍNH SÁCH QUYỀN RIÊNG TƯ
+(PRIVACY POLICY)
+
+Ứng dụng: Toan Tu Duy
+Gói ứng dụng (Package name): com.edu.tuduynhi
+Phiên bản chính sách: 1.0
+Ngày có hiệu lực: 15/06/2026
+Cập nhật lần cuối: 15/06/2026
+
+================================================================================
+1. GIỚI THIỆU
+================================================================================
+
+Chính sách Quyền riêng tư này mô tả cách MVP EDUCATION COMPANY LIMITED ("chúng tôi", "công ty") thu thập, sử dụng, lưu trữ và bảo vệ thông tin khi bạn sử dụng ứng dụng di động Toan Tu Duy ("Ứng dụng") trên thiết bị Android.
+
+Bằng việc tải xuống, cài đặt hoặc sử dụng Ứng dụng, bạn (hoặc phụ huynh/người giám hộ hợp pháp) đồng ý với các điều khoản trong Chính sách này. Nếu bạn không đồng ý, vui lòng không sử dụng Ứng dụng.
+
+================================================================================
+2. THÔNG TIN ĐƠN VỊ VẬN HÀNH
+================================================================================
+
+Tên công ty: MVP EDUCATION COMPANY LIMITED
+Địa chỉ: Hà Nội, Việt Nam
+Email liên hệ: nguyentienthanh7435@gmail.com
+Người phụ trách tài khoản: Phan Đức Long
+
+================================================================================
+3. ĐỐI TƯỢNG SỬ DỤNG
+================================================================================
+
+Ứng dụng được thiết kế cho trẻ em học toán tư duy, dưới sự hướng dẫn của phụ huynh hoặc người giám hộ. Chúng tôi không yêu cầu trẻ em tạo tài khoản, đăng nhập hoặc cung cấp thông tin nhận dạng cá nhân.
+
+================================================================================
+4. THÔNG TIN CHÚNG TÔI THU THẬP
+================================================================================
+
+4.1. Thông tin KHÔNG thu thập trực tiếp
+Chúng tôi KHÔNG thu thập các thông tin sau:
+- Họ tên, địa chỉ, số điện thoại, email của người dùng
+- Ảnh, video, âm thanh từ thiết bị
+- Vị trí địa lý (GPS)
+- Danh bạ, tin nhắn
+- Thông tin thanh toán
+- Tài khoản đăng nhập
+
+4.2. Dữ liệu lưu cục bộ trên thiết bị
+Ứng dụng chỉ lưu một số dữ liệu trên thiết bị của bạn (bộ nhớ trong) để vận hành tính năng học tập, bao gồm:
+- Ngôn ngữ đã chọn (Tiếng Việt / English)
+- Trạng thái đã hoàn thành màn hình giới thiệu (onboarding)
+- Tiến độ chơi game (số câu đã hoàn thành trong từng mức)
+
+Dữ liệu này được lưu bằng cơ chế SharedPreferences của Android, chỉ tồn tại trên thiết bị và KHÔNG được gửi lên máy chủ của chúng tôi.
+
+4.3. Dữ liệu kỹ thuật (hạn chế)
+Khi Ứng dụng tải phông chữ từ dịch vụ Google Fonts (nếu có kết nối Internet), thiết bị có thể gửi yêu cầu mạng tới máy chủ của Google để tải file phông chữ. Chúng tôi không nhận được dữ liệu này.
+
+================================================================================
+5. CÁCH CHÚNG TÔI SỬ DỤNG THÔNG TIN
+================================================================================
+
+Dữ liệu lưu cục bộ chỉ được dùng để:
+- Ghi nhớ ngôn ngữ bạn đã chọn
+- Lưu tiến độ học và danh hiệu trong ứng dụng
+- Không hiển thị lại màn hình giới thiệu sau lần đầu sử dụng
+
+Chúng tôi không dùng dữ liệu cho quảng cáo, phân tích hành vi người dùng, hoặc hồ sơ cá nhân.
+
+================================================================================
+6. CHIA SẺ THÔNG TIN VỚI BÊN THỨ BA
+================================================================================
+
+Chúng tôi KHÔNG bán, cho thuê hoặc chia sẻ dữ liệu cá nhân của người dùng với bên thứ ba vì mục đích thương mại.
+
+Ứng dụng hiện không tích hợp:
+- Quảng cáo (AdMob hoặc tương tự)
+- Phân tích (Firebase Analytics, Google Analytics, v.v.)
+- Mạng xã hội đăng nhập
+
+Dịch vụ bên thứ ba có thể được truy cập gián tiếp:
+- Google Fonts (Google LLC): tải phông chữ khi có Internet. Chính sách của Google: https://policies.google.com/privacy
+
+================================================================================
+7. QUYỀN RIÊNG TƯ CỦA TRẺ EM
+================================================================================
+
+Ứng dụng hướng tới đối tượng trẻ em. Chúng tôi:
+- Không yêu cầu trẻ em cung cấp thông tin nhận dạng cá nhân
+- Không tạo hồ sơ người dùng cho trẻ em
+- Không gửi dữ liệu trẻ em lên máy chủ của chúng tôi
+
+Phụ huynh/người giám hộ có thể xóa toàn bộ dữ liệu ứng dụng bằng cách gỡ cài đặt Ứng dụng hoặc xóa dữ liệu ứng dụng trong Cài đặt thiết bị Android.
+
+================================================================================
+8. LƯU TRỮ VÀ XÓA DỮ LIỆU
+================================================================================
+
+- Dữ liệu tiến độ và cài đặt được lưu trên thiết bị cho đến khi bạn xóa.
+- Khi gỡ cài đặt Ứng dụng, dữ liệu lưu cục bộ thường sẽ bị xóa cùng ứng dụng (tùy phiên bản Android).
+
+================================================================================
+9. BẢO MẬT
+================================================================================
+
+Chúng tôi áp dụng các biện pháp hợp lý để bảo vệ dữ liệu lưu trên thiết bị. Tuy nhiên, không có phương thức truyền tải hoặc lưu trữ điện tử nào an toàn tuyệt đối 100%.
+
+================================================================================
+10. QUYỀN CỦA NGƯỜI DÙNG
+================================================================================
+
+Bạn có quyền:
+- Yêu cầu giải thích về dữ liệu được lưu trong ứng dụng
+- Xóa dữ liệu bằng cách xóa dữ liệu ứng dụng hoặc gỡ cài đặt
+- Liên hệ với chúng tôi qua email ở mục 2
+
+================================================================================
+11. THAY ĐỔI CHÍNH SÁCH
+================================================================================
+
+Chúng tôi có thể cập nhật Chính sách này theo thời gian. Phiên bản mới sẽ được đăng tại cùng đường liên kết (URL) mà bạn cung cấp trên Google Play. Ngày "Cập nhật lần cuối" ở đầu tài liệu sẽ được điều chỉnh tương ứng.
+
+================================================================================
+12. LIÊN HỆ
+================================================================================
+
+Nếu bạn có câu hỏi về Chính sách Quyền riêng tư này, vui lòng liên hệ:
+
+MVP EDUCATION COMPANY LIMITED
+Email: nguyentienthanh7435@gmail.com
+Địa chỉ: Hà Nội, Việt Nam
+
+================================================================================
+ENGLISH SUMMARY (FOR REFERENCE)
+================================================================================
+
+App: Toan Tu Duy (com.edu.tuduynhi)
+Developer: MVP EDUCATION COMPANY LIMITED, Hanoi, Vietnam
+Contact: nguyentienthanh7435@gmail.com
+
+We do not collect personal information. The app only stores language preference, onboarding status, and game progress locally on your device. No ads. No analytics. No account required. Optional internet access may occur when downloading fonts from Google Fonts. Parents can delete all app data by uninstalling the app or clearing app data in Android settings.
+
+Effective date: June 15, 2026

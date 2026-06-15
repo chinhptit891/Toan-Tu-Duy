@@ -1,0 +1,127 @@
+---
+description: Quy tắc Flutter — Toan Tu Duy (toàn dự án, tổng hợp lỗi đã gặp)
+globs: lib/**,assets/**,android/**
+alwaysApply: true
+---
+
+# Toan Tu Duy — Flutter
+
+## Shell & navigation
+
+- Entry: `main.dart` → `AppGateScreen` → lần đầu: `LanguageScreen` → `OnboardingScreen` → `MainShellScreen`.
+- `MainShellScreen`: `IndexedStack` Map/Cúp + `AppBottomNav` chung — **không** nhúng bottom nav riêng trong `home_map_screen`.
+- Toolbar shell: `MainAppToolbar` (avatar + `context.s.toolbarTitle`) — dùng chung **Bản Đồ** và **Cúp**.
+- `GameToolbar` chỉ cho màn **game 1–7** (back + tên game).
+- `extendBody: true` trên shell để map phủ kín dưới bottom nav.
+
+## Bản đồ (`home_map_screen`)
+
+- **Stack full màn hình** — map `Positioned.fill`, **không** `Scaffold` cream chen giữa map và nav.
+- `AppBottomNav(overlay: true)`: viền mỏng trên, **không** bo góc 32px (gây hở nền cream).
+- Scroll focus ~**0.74** để thấy mức 1; label level từ `context.s` — **bỏ `const`** khi dùng `context.s`.
+- Lazy mở game: `level_screen_factory.dart` — **không** khởi tạo sẵn 7 `Widget` game trong `_levels`.
+
+## Startup — tránh màn trắng lâu
+
+- `AppStartup.warmUp()` trong `main()` (prefs/font nền).
+- `precacheShellAssets()` **sau frame 1** (`addPostFrameCallback`), không block `runApp`.
+- Tab Cúp: lazy `TrophyScreen` — chỉ build khi user chọn tab lần đầu.
+- Không decode map 2 lần; không load Google Fonts đồng bộ trên main thread lúc startup.
+
+## First-launch, Language & Onboarding
+
+- Locale + onboarding: `AppSettingsService` (`shared_preferences`).
+- Text UI: `context.s` — **không** hardcode tiếng Việt trong screen.
+- `AppStringsData`: dùng `static final` — **không** `const` khi có function refs.
+- **UI đơn giản**: `Column` + `SafeArea` + `Container`/`Text` — **không** `SpeechBubble`/`CustomPaint`/shadow phức tạp trên 2 màn này.
+- CTA: `OnboardingCtaButton` — `Material` + `InkWell` + `Text` bold; **không** `boxShadow` lồng trong `Container` (chữ bị che trên thiết bị thật).
+- Card cờ: một lớp `Ink` + `decoration` — không lồng `Material`/`Container` conflict.
+- Onboarding: **1 màn** (bỏ carousel dots).
+- Cờ: `flag_vn.png`, `flag_en.png` — **cùng style** (chữ nhật ngang, bo góc, flat); cờ bên trong **góc vuông**, không squircle.
+
+## Tiến độ & màn Cúp
+
+- `GameProgressService`: 7 game × 10 câu = **70 câu**; `recordCorrect(gameId)`.
+- % tổng: mỗi câu ≈ **1.4%** (100÷70) — **không** 7%/câu.
+- Hoàn thành 10/10 một game → mở **1 danh hiệu** trên `trophy_screen`.
+
+## Mẫu màn game (1–7)
+
+```
+Scaffold → Stack(bg cover) → SafeArea → Column
+  ├─ GameToolbar(title: tên game)     ← KHÔNG badge 1/10
+  ├─ Expanded → Stack(ScrollView + InteractiveMascotGuide trái dưới)
+  └─ Keypad cố định (GameNumButton + Xóa + KIỂM TRA)
+```
+
+- Tiến độ **Câu x/10** trong **card**, không toolbar.
+- Mascot: chỉ `saola_mascot.png` qua `MascotImage` (không `owl_mascot` — policy).
+- Bubble tự ẩn ~4–8s; tap mascot bật/tắt; Gợi ý → `message` + `revealTrigger++`.
+- Game 7: gợi ý **chỉ text mascot**, không card hồng / "Khám Phá!".
+
+## Nút & chữ (LỖI LẶP NHIỀU — Windows)
+
+| ❌ Không | ✅ Dùng |
+|---|---|
+| `Btn3D` keypad/nút chính | `Material` + `InkWell` + `Text(fontWeight: FontWeight.bold)` |
+| `FontWeight.w800` font hệ thống | `FontWeight.bold` |
+| Google Fonts trên nút vàng/xanh/hồng | `gameButtonTextStyle` hoặc bold hệ thống |
+| `GridView` + `Btn3D` keypad | `Row` + `GameNumButton` / `GamePillButton` |
+| `PopInAnimation` retrigger mỗi input | Animation một lần khi load câu |
+
+## Input & logic game
+
+- Nhập số: chọn ô trước (`_activeBox = -1`); không auto-nhảy ô.
+- Chọn số (2,4,5): **tap** — không `Draggable`/`DragTarget` (Windows kém).
+- 10 câu + `hint`; đúng → SnackBar → ~1.3s → tự sang câu → hết → dialog Về bản đồ.
+- Game 5 tam giác: `CustomPaint` — không `ClipPath` + `border` box.
+
+## Layout & asset
+
+- Column hẹp → `SingleChildScrollView` + `mainAxisSize: min`; keypad → padding bottom card ≥ 88px.
+- Ảnh `assets/images/` + `AppAssets`; thiếu `star.png` → `Icon(Icons.star)`.
+- Stitch: tải asset local; CSS animation → `effects.dart`.
+
+## Android build (Windows)
+
+- Lỗi cache Kotlin/Gradle (`shared_preferences_android`, đường dẫn có **khoảng trắng**):
+  1. `cd android && gradlew --stop`
+  2. Giữ `android/gradle.properties`: `kotlin.incremental=false`, `kotlin.compiler.execution.strategy=in-process`, `org.gradle.parallel=false`
+  3. `flutter clean` rồi build lại
+
+## Checklist trước khi xong
+
+1. `flutter analyze` pass
+2. Chữ/số trên nút màu nhìn thấy trên Windows + thiết bị thật
+3. Map full màn, nav không hở nền cream
+4. Startup: UI hiện nhanh, không trắng lâu
+5. Language/Onboarding: CTA thấy chữ; cờ EN/VN cùng style
+6. Mascot trái, Gợi ý đổi lời; 10 câu + Kiểm Tra
+7. i18n: `context.s` toàn app; không overflow
+
+## Lỗi đã gặp — không lặp lại
+
+| # | Triệu chứng | Nguyên nhân | Cách tránh |
+|---|-------------|-------------|------------|
+| 1 | Số/nút trắng | w800 / Btn3D / Google Fonts nút | Material + bold hệ thống |
+| 2 | Back không hiện | Icon thay `ic_back.png` | `GameToolbar` + `AppAssets.icBack` |
+| 3 | Kéo số không vào ô | Drag Windows | Tap chọn số / tap ô |
+| 4 | Gợi ý không đổi | Thiếu `revealTrigger` | Tăng khi Gợi ý |
+| 5 | Bubble che màn | Luôn hiện | `autoHideAfter` + tap mascot |
+| 6 | Mascot sai phía | Bubble trái | `bottomLeft`, bubble phải |
+| 7 | Overflow 24px | Column + keypad | ScrollView + thu spacing |
+| 8 | Tam giác viền lỗi | ClipPath + border | CustomPaint |
+| 9 | Game 1 câu | Chưa implement | 10 `_kProblems` + state |
+| 10 | Card gợi ý to | Copy Stitch | Chỉ mascot text |
+| 11 | Thiếu mức 1 map | Scroll mặc định | `focusTop = 0.74` |
+| 12 | Asset đỏ | Path thiếu | Local + `AppAssets` |
+| 13 | Badge 1/10 toolbar | Copy Stitch | Tiến độ trong card |
+| 14 | Map không liền mạch | Scaffold cream + nav bo góc | Stack full + `extendBody` |
+| 15 | Màn trắng lâu | Eager 7 game + Trophy + precache sync | Lazy + `AppStartup` |
+| 16 | Build Android fail | Kotlin cache lock Windows | `gradle.properties` + `--stop` |
+| 17 | CTA không thấy chữ | `boxShadow` lồng Container | Nền + viền, không shadow lồng |
+| 18 | Language UI lỗi | SpeechBubble/Stack phức tạp | View thường Column/Container |
+| 19 | Cờ EN khác VN | Squircle vs chữ nhật | Cùng style flat bo góc |
+| 20 | % Cúp sai | 7%/câu | 100÷70 ≈ 1.4%/câu |
+| 21 | `const` + `context.s` | Widget const dùng locale | Bỏ `const` parent |
+| 22 | Owl mascot policy | Asset không phù hợp store | `saola_mascot.png` |
